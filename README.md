@@ -31,3 +31,7 @@ I most likely do not like you.
 
 
 ![aids](https://github.com/tobviaxs/tobviaxs/blob/main/Vy4Lpvva2awlIpD3Aa.gif?raw=true)
+
+
+<b>HALL OF SHAME/HALL OF GEM aka MINE AND MY FRIENDS SCREENSHOTS</b>
+
