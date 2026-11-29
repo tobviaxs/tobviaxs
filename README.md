@@ -28,7 +28,7 @@ I most likely do not like you.
 
 <b>My blinkies and stamps.</b>
 
-<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/e62c2c54-7c23-4149-ae2b-8a3be805300d"/>[aidss](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-aidstard.gif?raw=true)
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/e62c2c54-7c23-4149-ae2b-8a3be805300d"/> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-aidstard.gif?raw=true)
 
 
 
