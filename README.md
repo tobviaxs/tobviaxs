@@ -28,7 +28,7 @@ I most likely do not like you.
 
 <b>My blinkies and stamps.</b>
 
-<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/e62c2c54-7c23-4149-ae2b-8a3be805300d"/> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-aidstard.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/stamp-pukes-in.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-busy-chasing-bugs.gif?raw=true) <img width="99" height="57" alt="image" src="https://github.com/user-attachments/assets/367c826d-1c59-45e2-93b3-66ab9e50ac16" /> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-i-will-give-you-hiv-consensually.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-don-t-annoy-me-or-i-will-stream-my-suicide.gif?raw=true)
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/e62c2c54-7c23-4149-ae2b-8a3be805300d"/> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-aidstard.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/stamp-pukes-in.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-busy-chasing-bugs.gif?raw=true) <img width="99" height="57" alt="image" src="https://github.com/user-attachments/assets/367c826d-1c59-45e2-93b3-66ab9e50ac16" /> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-i-will-give-you-hiv-consensually.gif?raw=true) <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/4a0dcffa-095e-4825-93d3-5e5994378065" /> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-don-t-annoy-me-or-i-will-stream-my-suicide.gif?raw=true)
 
 
 
