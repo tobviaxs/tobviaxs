@@ -26,7 +26,7 @@ I most likely do not like you.
 
 <sub> Stop pestering my friends about MY fucking views, if you want to know something about me, ask ME, instead of blocking me and then whispering my close ones like a pussy. Grow some balls and handle shit by yourself, especially when it comes to the "SYS" stuff. Learn to read and comprehend what you are reading. I DO NOT HATE PEOPLE WHO HAVE THE DISORDER. I AM SKEPTICAL OF THOSE WHO PUT THAT ON THEIR PONIES (they can still interact and I will entertain it). I DO NOT WANT PEOPLE WHO FAKE IT TO INTERACT. </sub>
 
-<b>My blinkies and stamps.</b>
+<b>(mostly) My blinkies and stamps.</b>
 
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/e62c2c54-7c23-4149-ae2b-8a3be805300d"/> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-aidstard.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/stamp-pukes-in.gif?raw=true) ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-busy-chasing-bugs.gif?raw=true) <img width="99" height="57" alt="image" src="https://github.com/user-attachments/assets/367c826d-1c59-45e2-93b3-66ab9e50ac16" /> ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-i-will-give-you-hiv-consensually.gif?raw=true)<img width="99" height="56" alt="stamp-glitter" src="https://github.com/user-attachments/assets/77f5f4b6-c11e-4ff4-8f85-a7edad0320ea" />
  ![blinkie](https://github.com/tobviaxs/tobviaxs/blob/main/blinkie-don-t-annoy-me-or-i-will-stream-my-suicide.gif?raw=true) <img width="99" height="56" alt="stamp-where-are-the-suicidal-anarchists" src="https://github.com/user-attachments/assets/a2523956-3928-4af0-8823-3944ca82a286" />
