@@ -20,6 +20,8 @@ Proship is common sense, I do not want to see you nor hear your justifications a
 
 Skeptical of people who put "SYS" in their pony names or claim to have 23423423 disorders. There are way too many DID/OSDD and BPD/schizoaffective fakers to not be suspicious anymore. If you ARE faking, then just stay the fuck away from me, I will not be nice to you (ENDO "systems" - you are NOT valid and delusional). 
 
+I do not chase after people. If you block me/unfriend me, I will not be sending goons to talk to you, and I expect the same from you. 
+
 
 I most likely do not like you.
 
