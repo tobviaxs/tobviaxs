@@ -25,6 +25,3 @@ I most likely do not like you.
 
 
 <sub> Stop pestering my friends about MY fucking views, if you want to know something about me, ask ME, instead of blocking me and then whispering my close ones like a pussy. Grow some balls and handle shit by yourself, especially when it comes to the "SYS" stuff. Learn to read and comprehend what you are reading. I DO NOT HATE PEOPLE WHO HAVE THE DISORDER. I AM SKEPTICAL OF THOSE WHO PUT THAT ON THEIR PONIES (they can still interact and I will entertain it). I DO NOT WANT PEOPLE WHO FAKE IT TO INTERACT. </sub>
-
-<b>DOCKIES</b>
-!<img width="1305" height="636" alt="image" src="https://github.com/user-attachments/assets/54556f7a-d8e7-4190-b873-f087102b2541" />
