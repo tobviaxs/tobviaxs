@@ -5,7 +5,7 @@ I don't feel like making this look fancy.
 My name is Tobias, I also go by Rabid. Punk, ACAB, Skeptic. I am Slavic (sadly Polish), I like cybersecurity (mostly malware and scam awareness), art, music and tinkering with electronics. I WILL help you fix your PC or get rid of malware with pleasure. Please let me dig in your devices. 
 
 
-I hide freely if you are weird or annoying, or if your DNI list is AIDS and very long.
+I hide freely if you are weird or annoying, or if your DNI list is AIDS and very long. I don't roleplay with randos and will ignore you/tell you to go away.
 
 If your skins are bright and colorful and contrasting you are being hid permanently because I have severe eye problems and that gives me a splitting headache to look at your vomit ugly fucking palette.
 
