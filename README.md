@@ -18,7 +18,7 @@ The Coffin of Andy and Leyley fans can fuck off, as well as Alfreds Playhouse, t
 
 Proship/profic is common sense, I do not want to see you nor hear your justifications about trauma coping. Any pro-contact illegal paraphilias I do not want to interact with. Age-players can also pull the trigger on themselves, I don't care, I don't see it as a "kink". If whatever you're into lacks actual consent, no matter fiction or real life, you should be jailed forever and kept in isolation.
 
-Skeptical of people who put "SYS" in their pony names or claim to have 23423423 disorders. There are way too many DID/OSDD and BPD/schizoaffective fakers to not be suspicious anymore. If you ARE faking, then just stay the fuck away from me, I will not be nice to you (ENDO "systems" - you are NOT valid and delusional). 
+If you fake disorders for attention/empathy, you are not getting any of that from me. (ENDO "systems" - you are NOT valid and delusional). 
 
 I do not chase after people. If you block me/unfriend me, I will not be sending goons to talk to you, and I expect the same from you. 
 
@@ -26,7 +26,7 @@ I do not chase after people. If you block me/unfriend me, I will not be sending 
 I most likely do not like you.
 
 
-<sub> Stop pestering my friends about MY fucking views, if you want to know something about me, ask ME, instead of blocking me and then whispering my close ones like a pussy. Grow some balls and handle shit by yourself, especially when it comes to the "SYS" stuff. Learn to read and comprehend what you are reading. I DO NOT HATE PEOPLE WHO HAVE THE DISORDER. I AM SKEPTICAL OF THOSE WHO PUT THAT ON THEIR PONIES (they can still interact and I will entertain it). I DO NOT WANT PEOPLE WHO FAKE IT TO INTERACT. </sub>
+<sub> Stop pestering my friends about MY fucking views, if you want to know something about me, ask ME, instead of blocking me and then whispering my close ones like a pussy. Grow some balls and handle shit by yourself.</sub>
 
 <b>(mostly) My blinkies and stamps.</b><sub>They are fun to make, hit me up and I will make you some.</sub>
 
