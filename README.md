@@ -16,7 +16,7 @@ I say slurs that I can reclaim. Hide me if you don't like slurs, I will not list
 
 The Coffin of Andy and Leyley fans can fuck off, as well as Alfreds Playhouse, the weird fucking Boyfriend game and anyone who engages in "fandoms" surrounding vent content. TCC also, if you dick ride school shooters please admit yourself to a psych ward.
 
-Proship/profic is common sense, I do not want to see you nor hear your justifications about trauma coping. Any pro-contact illegal paraphilias I do not want to interact with. Age-players can also pull the trigger on themselves, I don't care, I don't see it as a "kink". If whatever you're into lacks actual consent, no matter fiction or real life, you should be jailed forever and kept in isolation.
+Proship/profic is common sense, I do not want to see you nor hear your justifications about trauma coping. Any pro-contact illegal paraphilias I do not want to interact with. Age-players can also pull the trigger on themselves, I don't care, I don't see it as a "kink". If whatever you're into lacks actual consent, no matter fiction or real life, you should be jailed forever and kept in isolation. Radqueers I do not want to see either.
 
 If you fake disorders for attention/empathy, you are not getting any of that from me. (ENDO "systems" - you are NOT valid and delusional). 
 
