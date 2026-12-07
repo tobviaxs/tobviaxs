@@ -24,6 +24,8 @@ If you fake disorders for attention/empathy, you are not getting any of that fro
 
 I do not chase after people. If you block me/unfriend me, I will not be sending goons to talk to you, and I expect the same from you. <b>If you get mad and obsessive about someone hiding you on this brony pixel game, for the love of god, log off. It is obnoxious that you people shit the bed over someone using an in-game function that is meant to improve their experience. And stop asking ME why my friends hid you — means they had their reasons and it's nothing you can change.</b>
 
+<sub> I don't care for drama. It's childish. Just block each other. If you drag me into one I assure you we won't be friends anymore.</sub>
+
 
 I most likely do not like you.
 
