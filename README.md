@@ -40,7 +40,7 @@ I most likely do not like you.
 
 <b>Remember that the block button exists. Curate your Online experience.</b>
 
-<img width="359" height="389" alt="block button" src="https://github.com/user-attachments/assets/63f411d9-5587-4dee-9b1b-dc474416efe7" />
+<img width="359" height="389" alt="block button" src="https://github.com/user-attachments/assets/63f411d9-5587-4dee-9b1b-dc474416efe7"/>
 
 
 
